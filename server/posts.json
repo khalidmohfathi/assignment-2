@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "userId": 1,
+    "title": "Getting started with React",
+    "body": "React helps you build interfaces from small reusable components. Start with a component, return some JSX, and render it on the page.",
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 2,
+    "userId": 1,
+    "title": "Why components matter",
+    "body": "A component keeps its markup and behavior together. You can reuse the same card or button in many places without copying code.",
+    "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 3,
+    "userId": 2,
+    "title": "Understanding props",
+    "body": "Props are values passed from a parent component to a child. They let one component display different content in different places.",
+    "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 4,
+    "userId": 2,
+    "title": "Using state in a page",
+    "body": "State stores information that can change over time. When state changes, React updates the interface to match the new value.",
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 5,
+    "userId": 3,
+    "title": "Fetching data with Axios",
+    "body": "Axios sends HTTP requests and returns promises. You can read the response data, handle errors, and show a loading message while waiting.",
+    "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 6,
+    "userId": 3,
+    "title": "When to use useEffect",
+    "body": "Use an effect to synchronize a component with something outside React, such as a network request. The dependency array controls when it runs.",
+    "image": "https://images.unsplash.com/photo-1685558589023-3297b012d8bc?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 7,
+    "userId": 4,
+    "title": "Handling loading and errors",
+    "body": "A useful data page shows a loading state while a request is pending and a clear message when the request fails.",
+    "image": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 8,
+    "userId": 4,
+    "title": "Routing between pages",
+    "body": "React Router connects a URL to a component. Links let people navigate without a full page reload.",
+    "image": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 9,
+    "userId": 5,
+    "title": "Reading a route parameter",
+    "body": "A route such as posts slash id can represent one item. useParams reads the id from the URL so the detail page can find that item.",
+    "image": "https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 10,
+    "userId": 5,
+    "title": "Building a search input",
+    "body": "A controlled input stores its value in React state. Filter the loaded posts with that value to update the list as the user types.",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 11,
+    "userId": 6,
+    "title": "Styling with Tailwind",
+    "body": "Tailwind utility classes let you style spacing, colors, borders, and layouts directly in your JSX.",
+    "image": "https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 12,
+    "userId": 6,
+    "title": "A small workshop challenge",
+    "body": "Try adding a filter by author, a clear search button, or a refresh button. Each change gives you practice with state and rendering.",
+    "image": "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=900&q=80"
+  }
+]
